@@ -133,7 +133,7 @@ Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 
 ## *4. Technical Document*
 ### *4.1 Class Diagram*
-![](https://drive.google.com/file/d/1xwS50f4AIzKaj5iHM0jhgm1h3ITrMX7b/view?usp=sharing)
+![](https://drive.google.com/file/d/1_uuPRZaK8tVlhkFjVLiQnbd6sONQKEHV/view?usp=sharing)
 
 ### *4.2 Activity Diagram*
 ![](https://github.com/YusufHusain243/Diagram/blob/dacc8af487f8852b32766833fbacda88a950ce49/Untitled%20Diagram-Page-2.drawio.png)

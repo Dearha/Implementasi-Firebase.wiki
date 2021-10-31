@@ -136,7 +136,7 @@ Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 ![](https://github.com/Dearha/Images/blob/34da5137e24945ea40cc826117dc479d6029654d/Class%20Diagram.drawio.png)
 
 ### *4.2 Activity Diagram*
-![](https://github.com/YusufHusain243/Diagram/blob/dacc8af487f8852b32766833fbacda88a950ce49/Untitled%20Diagram-Page-2.drawio.png)
+![](https://github.com/Dearha/Images/blob/938f0fa6eb4ba351c3cb7a03eba4168c0ef117b3/Activity20Diagram.png)
 
 ## *5. Administrative Data*
 ### *5.1 Firebase*
